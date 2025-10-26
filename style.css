@@ -1,0 +1,53 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background-color: red;
+}
+.container{
+    width: 50%;
+    background-color: rgba(255, 0, 0, 0.295);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-transform: capitalize;
+    
+    
+}
+.fistname{
+    background-color: rgba(247, 243, 243, 0.534);
+    padding: 5px;
+    margin: ;
+    display: flex;
+    gap: 50px;
+    border: 1px solid red;
+    border-radius: 5px;
+}
+label{
+    font-weight: bold;
+    padding:15px;
+    margin-left: 15px;
+    font-size: 15px;
+    text-transform: capitalize;
+}
+input{
+    width: 100%;
+    height: 40px;
+    margin-left: 20px;
+}
+.address {
+
+    
+}
+#nbr{
+    width: 1000px;
+    height: ;
+}
+#address{
+    width: 1000px;
+    height: 150px;}
+
+
+
+
+    

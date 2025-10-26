@@ -1,0 +1,155 @@
+/* Basic Reset and Setup */
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0; /* Light background for the page */
+}
+
+.quiz-container {
+    width: 90%;
+    max-width: 450px; /* Typical width for a card-like app element */
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Header Styling */
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee; /* Separator line */
+}
+
+.app-title {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #333;
+}
+
+.time-left {
+    background-color: #1a73e8; /* Blue background */
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.time {
+    font-weight: bold;
+    background-color: #000; /* Black background for the time number */
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+/* Question Section Styling */
+.question-text {
+    font-size: 1.5em;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Options List Styling */
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.option-item {
+    background-color: #f0f0f0;
+    padding: 12px 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #555;
+}
+
+/* Correct/Selected Option Styling (Green) */
+.option-item.correct {
+    background-color: #e6ffe6; /* Light green background */
+    border-color: #5cb85c; /* Green border */
+    color: #3c763d; /* Darker green text */
+    font-weight: bold;
+}
+
+.option-item.correct .icon {
+    color: #5cb85c;
+}
+
+/* Incorrect Option Styling (Red, if the user chose it) */
+.option-item.incorrect.failed {
+    background-color: #f2dede; /* Light red background */
+    border-color: #a94442; /* Red border */
+    color: #a94442; /* Darker red text */
+    font-weight: bold;
+}
+
+.option-item.incorrect.failed .icon {
+    color: #a94442;
+}
+
+/* Incorrect Option Styling (Default, if not chosen but not correct) */
+.option-item.incorrect {
+    /* Style for the first option that was not the user's choice nor correct */
+    background-color: #f0f0f0;
+    border-color: #ccc;
+    color: #555;
+    /* Optional: can be styled differently if it was the user's wrong choice */
+}
+
+/* Icon Styling (Checkmark or Cross) */
+.icon {
+    font-size: 1.2em;
+    margin-left: 10px;
+    line-height: 1; /* Aligns the icon properly */
+}
+
+/* Footer Styling */
+.quiz-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #eee; /* Separator line */
+}
+
+.question-count {
+    font-size: 1em;
+    color: #777;
+}
+
+/* Next Button Styling */
+.next-btn {
+    background-color: #1a73e8; /* Blue background */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.next-btn:hover {
+    background-color: #145cb7; /* Darker blue on hover */
+}
+
